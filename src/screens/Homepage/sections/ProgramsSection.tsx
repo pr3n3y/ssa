@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { Card, CardContent } from "../../../components/ui/card";
 import { AnimatedSection } from "../../../components/AnimatedSection";
 import { programs } from "../data";
@@ -34,19 +35,22 @@ export const ProgramsSection = (): JSX.Element => (
         </div>
       </div>
 
-      <div className="grid grid-cols-3 gap-10 mt-16">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-10 mt-10 lg:mt-16">
         {programs.map((program, index) => (
           <Card
             key={index}
-            className="w-full h-fit rounded-[10px] overflow-hidden relative"
+            className="w-full h-[320px] lg:h-[380px] rounded-[10px] overflow-hidden relative"
           >
-            <img
+            <Image
               src={program.image}
-              className="w-full h-full object-cover"
               alt={`${program.name} Program`}
+              fill
+              className="object-cover"
+              loading="lazy"
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             />
             <div className="absolute inset-0 bg-[#00000054]"></div>
-            <CardContent className="absolute bottom-0 left-0 right-0 text-center p-6">
+            <CardContent className="absolute bottom-0 left-0 right-0 text-center p-6 z-10">
               <h3 className="[font-family:'Matter-Medium',Helvetica] font-medium text-white text-[28px]">
                 {program.name}
               </h3>

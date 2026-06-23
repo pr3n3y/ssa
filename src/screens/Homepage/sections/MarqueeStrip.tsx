@@ -11,7 +11,7 @@ export default function MarqueeStrip() {
         className="flex items-center flex-shrink-0 w-fit"
       >
         <span
-          className="text-7xl font-black tracking-widest mx-3"
+          className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-widest mx-2 lg:mx-3"
           style={
             isOutline
               ? { color: "transparent", WebkitTextStroke: "1.5px #A4C72E" }
@@ -20,7 +20,7 @@ export default function MarqueeStrip() {
         >
           {word}
         </span>
-        <span className="text-xl font-bold mx-10" style={{ color: "#A4C72E" }}>
+        <span className="text-base sm:text-lg lg:text-xl font-bold mx-4 sm:mx-7 lg:mx-10" style={{ color: "#A4C72E" }}>
           ·
         </span>
       </span>
@@ -28,10 +28,9 @@ export default function MarqueeStrip() {
   };
 
   return (
-    <section className="pt-16 pb-28 w-full bg-white overflow-hidden border-y border-gray-100">
+    <section className="pt-10 sm:pt-12 lg:pt-16 pb-16 sm:pb-20 lg:pb-28 w-full bg-white overflow-hidden border-y border-gray-100">
       <div className="flex w-max animate-marquee">
         {items.map((word, i) => renderItem(word, i))}
-        {/* Duplicate for seamless loop */}
         {items.map((word, i) => renderItem(word, i, "dup-"))}
       </div>
 

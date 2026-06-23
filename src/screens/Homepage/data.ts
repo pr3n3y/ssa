@@ -1,12 +1,12 @@
 export const navItems = [
-  "About Us",
-  "Matches",
-  "Programs",
-  "Coaches",
-  "Amenities",
-  "Events",
-  "News",
-  "Blogs",
+  // "About Us",
+  // "Matches",
+  // "Programs",
+  // "Coaches",
+  // "Amenities",
+  // "Events",
+  // "News",
+  // "Blogs",
 ];
 
 export const keyFeatures = [
@@ -25,12 +25,20 @@ export const keyFeatures = [
 ];
 
 export const programs = [
-  { name: "Academy", slogan: "Live and train with us", image: "/academy.png" },
-  { name: "Camps", slogan: "Train like a pro with us", image: "/camps.png" },
+  {
+    name: "Academy",
+    slogan: "Live and train with us",
+    image: "https://images.unsplash.com/photo-1541919329513-35f7af297129?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    name: "Camps",
+    slogan: "Train like a pro with us",
+    image: "https://images.unsplash.com/photo-1609710228159-0fa9bd7c0827?auto=format&fit=crop&w=600&q=80",
+  },
   {
     name: "Performance",
     slogan: "Elevate your game with us",
-    image: "/performance.png",
+    image: "https://images.unsplash.com/photo-1524117074681-31bd4de22ad3?auto=format&fit=crop&w=600&q=80",
   },
 ];
 
@@ -38,17 +46,17 @@ export const professionals = [
   {
     name: "Craig Tiley",
     title: "CEO Tennis Australia & Australian Open",
-    image: "/team-1.png",
+    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=500&h=500&q=80",
   },
   {
     name: "Stephen Farrow",
     title: "Director - Tournament, Players & International Relations",
-    image: "/team-2.png",
+    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=500&h=500&q=80",
   },
   {
     name: "Cameron Pearson",
     title: "Head Major Events - Tennis Australia",
-    image: "/team-3.png",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&h=500&q=80",
   },
 ];
 

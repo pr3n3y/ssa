@@ -15,7 +15,7 @@ import MarqueeStrip from "./sections/MarqueeStrip";
 export const Homepage = (): JSX.Element => {
   return (
     <div className="bg-white flex flex-row justify-center w-full">
-      <div className="bg-white overflow-hidden w-full relative">
+      <div className="bg-white overflow-x-hidden w-full relative">
         <HeroSection />
         <AboutSection />
         <TestimonialSection />
